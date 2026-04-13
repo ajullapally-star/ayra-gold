@@ -1,0 +1,17 @@
+{
+    "name": "Ayra Gold Exchange",
+    "short_name": "Ayra Gold",
+    "description": "Sell your pledged and retail gold instantly at the highest market rates.",
+    "start_url": "/index.html",
+    "display": "standalone",
+    "background_color": "#0a0a0c",
+    "theme_color": "#D4AF37",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230a0a0c'/%3E%3Ccircle cx='50' cy='50' r='40' fill='none' stroke='%23D4AF37' stroke-width='4'/%3E%3Ctext x='50' y='50' font-family='sans-serif' font-size='40' fill='%23D4AF37' text-anchor='middle' alignment-baseline='central'%3E✧%3C/text%3E%3C/svg%3E",
+            "type": "image/svg+xml",
+            "sizes": "192x192 512x512"
+        }
+    ]
+}
